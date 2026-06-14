@@ -1,0 +1,37 @@
+{
+  "short_name": "Space Escape",
+  "name": "Space Escape",
+  "description": "Premium kalitede retro-modern uzay savaşı ve galaksi savunması oyunu! Çevrimdışı oynanabilir.",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0b0b16",
+  "theme_color": "#0b0b16",
+  "display": "standalone",
+  "orientation": "portrait",
+  "categories": ["games", "arcade", "action"]
+}
